@@ -85,6 +85,12 @@
   .tip b{color:var(--coral)}
   .tip + .tip{margin-top:12px}
 
+  .subhead{font-size:18px;font-weight:900;margin:26px 0 12px}
+  .subhead:first-of-type{margin-top:4px}
+  .subhead .en{font-family:Archivo,sans-serif;color:var(--coral)}
+  .tip.sand{background:rgba(232,195,154,.10)}
+  .tip.sand b{color:var(--sand)}
+  .find-table th:first-child{width:52px}
   .fix-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;align-items:stretch}
   .fix-step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
   .fix-step .step-no{font-family:Archivo,sans-serif;font-weight:900;color:var(--coral);font-size:13px;letter-spacing:.18em;margin-bottom:6px}
@@ -157,13 +163,14 @@
     <div>
     <p class="kicker">Spikle · Rotation</p>
     <h1><span class="en">Spikle</span> 輪轉企位</h1>
-    <p class="lead">本頁整理 Spikle 在對方發球前的企位。Rotation 1–6 是六個輪轉位置，全部由 S（二傳）負責二傳，OH1 唔 stay。後二只有喺後排時先幫手接一傳，前排時唔接一傳，直接返位準備攻擊。接發球時 L（自由人）喺場內後排，換出後排快攻；到嗰個快攻輪到開波，L 先換出去場邊。位置用香港叫法：二傳、大主攻、小主攻、快攻、後二、自由人，不用球員姓名。</p>
+    <p class="lead">本頁分開兩套企位，唔好撈亂：一係接一傳企位（對方發球前），二係防守企位（自己發球後，前排攔網、後排防守）。Rotation 1–6 是六個輪轉位置，全部由 S（二傳）負責二傳，OH1 唔 stay。後二只有喺後排時先幫手接一傳，前排時唔接一傳，直接返位準備攻擊。接發球時 L（自由人）喺場內後排，換出後排快攻；自己發球時，除咗 R2、R5 輪到後排快攻開波、L 要喺場邊之外，其餘四輪 L 已喺後排防守。位置用香港叫法：二傳、大主攻、小主攻、快攻、後二、自由人，不用球員姓名。</p>
     <div class="legend">
       <span><i class="dot setter"></i>橙色圓圈 = 二傳 S</span>
       <span><i class="dot player"></i>灰色圓圈 = 其他位置</span>
       <span><i class="dot libero"></i>沙色圓圈 = L 自由人，喺後排換出快攻</span>
-      <span><i class="dot out"></i>場邊虛線圓圈 = 俾 L 換出嘅快攻</span>
-      <span><i class="dot line"></i>紅線 = 兩人不可交換前後／左右次序</span>
+      <span><i class="dot out"></i>場邊虛線圓圈 = 嗰一刻唔喺場內嘅人（接一傳係快攻；R2、R5 自己開波係 L）</span>
+      <span><i class="dot line"></i>紅線只喺接一傳圖出現 = 兩人不可交換前後／左右次序</span>
+      <span>防守圖：近網三人攔網，後排三人防守，「開波」標示邊個發球</span>
       <span>網在圖上方 · 虛線是三米線 · 近網是前排</span>
       <span>後二：後排先接一傳 · 前排直接返位準備攻擊</span>
       <span>Setter 接咗第一球 → L 修正第二球</span>
@@ -174,8 +181,8 @@
 
 <section id="viewer">
   <div class="wrap">
-    <h2><span class="num">01</span>企位圖</h2>
-    <p class="sub">選輪轉就睇到企位，全部由 S 二傳，OH1 唔 stay。</p>
+    <h2><span class="num">01</span>接一傳企位</h2>
+    <p class="sub">對方發球前嘅企位，選輪轉就睇到，全部由 S 二傳，OH1 唔 stay。自己發球後嘅防守企位喺下一部分，兩套唔好撈亂。</p>
     <div class="controls">
       <div class="ctl-row" id="rotTabs"><span class="ctl-label">輪轉</span></div>
     </div>
@@ -193,7 +200,7 @@
           <div class="rowbox"><h4>後排（遠離網，左至右）</h4><ul id="backRow"></ul></div>
         </div>
         <div class="tip"><b>避免越位：</b>對方發球擊球的一刻，紅線連接的球員必須保持圖中的前後及左右次序；次序調亂屬於越位。發球後，球員才移動到進攻或防守位置。</div>
-        <div class="tip"><b>L 換人：</b>接發球時 L 喺場內，換出後排快攻（R1、R2、R6 換 M2；R3、R4、R5 換 M1）。我方發球輪到嗰個快攻開波，L 先去場邊，由快攻入返嚟開波。</div>
+        <div class="tip"><b>L 換人：</b>接發球時 L 喺場內，換出後排快攻（R1、R2、R6 換 M2；R3、R4、R5 換 M1）。我方發球輪到後排快攻開波（R2 係 M2、R5 係 M1），L 先去場邊，由快攻入返嚟開波同守嗰一輪；要等對方攞返發球權，L 先換入返嚟。</div>
         <div class="tip"><b>後二接一傳：</b>後二只有喺後排時（R2、R3、R4）先幫手接一傳；喺前排時（R1、R5、R6）唔接一傳，直接返位準備攻擊。</div>
         <div class="tip"><b>Setter 接咗第一球：</b>第二球由 L（自由人）上前修正，Setter 唔好再追，攻手照原本路線準備進攻。</div>
       </div>
@@ -201,9 +208,37 @@
   </div>
 </section>
 
+<section id="defense">
+  <div class="wrap">
+    <h2><span class="num">02</span>防守企位（自己發球後）</h2>
+    <p class="sub">自己發球後、對方組織進攻時嘅基本防守企位，同上面接一傳企位係兩回事。前排三人近網攔網，後排三人防守；圖中「開波」標示嗰一輪邊個發球，企位係開完波之後嘅防守位。</p>
+    <div class="controls">
+      <div class="ctl-row" id="defRotTabs"><span class="ctl-label">輪轉</span></div>
+    </div>
+    <div class="stage">
+      <div class="court-card">
+        <div id="defCourt"></div>
+        <div class="court-cap">防守企位（自己發球後）· 近網三人攔網，後排三人防守 · R2、R5 係快攻開波，L 喺場邊，嗰一輪防守無 L</div>
+      </div>
+      <div class="info-card">
+        <span class="variant-tag" id="defInfoTag"></span>
+        <h3 id="defInfoTitle"></h3>
+        <p class="note" id="defInfoNote"></p>
+        <div class="rows">
+          <div class="rowbox"><h4>前排攔網（左至右）</h4><ul id="defFrontRow"></ul></div>
+          <div class="rowbox"><h4>後排防守（左至右）</h4><ul id="defBackRow"></ul></div>
+        </div>
+        <div class="tip"><b>前後分工：</b>前排三人負責攔網同封網前波；後排三人負責接扣球同吊球，L 守中間。圖中係基本位，對方攻邊一邊，後排就跟攔網封邊再一齊移位。</div>
+        <div class="tip sand"><b>邊輪無 L：</b>R2 由 M2（快攻二）開波、R5 由 M1（快攻一）開波，開波嗰刻快攻喺場內、L 喺場邊，嗰一輪防守無 L，由快攻守後排右邊。連續得分就由同一個快攻繼續開波，L 繼續喺場邊；打完嗰分而且對方攞返發球權，L 先換入守中間，唔可以打緊嗰分中途換入。其餘四輪自己開波時，L 已喺場內後排防守。</div>
+        <div class="tip"><b>唔好撈亂：</b>接一傳圖係對方開波前嘅企位，要守紅線嘅前後、左右次序；防守圖係自己開完波之後，已經可以換位去攔網同防守位，所以兩套企法唔同。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="libero-fix">
   <div class="wrap">
-    <h2><span class="num">02</span>Setter 接咗，L 修正</h2>
+    <h2><span class="num">03</span>Setter 接咗，L 修正</h2>
     <p class="sub">接發球或防守時，如果二傳 S 被迫接咗第一球，佢就唔好再追第二球。第二球理論上由自由人 L 上前修正，將波托俾攻手打。</p>
     <div class="fix-flow">
       <div class="fix-step">
@@ -230,12 +265,12 @@
 
 <section id="find">
   <div class="wrap">
-    <h2><span class="num">03</span>按位置查企位</h2>
-    <p class="sub">選取一個位置後，表格會列出該位置在六個輪轉中的企位；上方企位圖亦會以沙色圓圈標示該位置。</p>
+    <h2><span class="num">04</span>按位置查企位</h2>
+    <p class="sub">選取一個位置後，表格會分開列出該位置喺六個輪轉嘅接一傳企位同防守企位；上方兩套圖亦會以沙色圓圈標示該位置。</p>
     <div class="player-chips" id="playerChips"></div>
     <div style="overflow-x:auto">
     <table class="find-table">
-      <thead><tr><th>輪轉</th><th>企位</th></tr></thead>
+      <thead><tr><th>輪轉</th><th>接一傳（對方發球前）</th><th>防守（自己發球後）</th></tr></thead>
       <tbody id="findBody"></tbody>
     </table>
     </div>
@@ -244,15 +279,18 @@
 
 <section id="all">
   <div class="wrap">
-    <h2><span class="num">04</span>全部一覽</h2>
-    <p class="sub">六個企位圖一次列出，Rotation 1–6 各一張。選取任何一圖，上方會顯示放大版本及說明。</p>
+    <h2><span class="num">05</span>全部一覽</h2>
+    <p class="sub">接一傳同防守各六張，Rotation 1–6 各一張，分開兩組列出。選取任何一圖，上方相應部分會顯示放大版本及說明。</p>
+    <h3 class="subhead"><span class="en">A</span> 接一傳六圖（對方發球前）</h3>
     <div class="grid" id="miniGrid"></div>
+    <h3 class="subhead"><span class="en">B</span> 防守六圖（自己發球後）</h3>
+    <div class="grid" id="defMiniGrid"></div>
   </div>
 </section>
 
 <section id="roster">
   <div class="wrap">
-    <h2><span class="num">05</span>位置一覽</h2>
+    <h2><span class="num">06</span>位置一覽</h2>
     <p class="sub">位置用香港叫法：二傳、大主攻、小主攻、快攻、後二、自由人。圖中只標位置，不用球員姓名，方便按位置對照。</p>
     <div class="roster" id="rosterGrid"></div>
   </div>
@@ -260,18 +298,18 @@
 
 
 <footer>
-  <div class="wrap">Spikle 輪轉企位 · 企位以教練最新指示為準。</div>
+  <div class="wrap">Spikle 輪轉企位 · 防守圖為基本企位，按對方進攻方向同攔網封邊再調整；企位以教練最新指示為準。</div>
 </footer>
 
 <script>
 var PLAYERS = {
-  m2:     {abbr:"M2",  zh:"快攻二", role:"快攻手，主要在前排打快攻及攔網；後排時俾 L 換出，輪到開波先入返嚟"},
-  s:      {abbr:"S",   zh:"二傳",   role:"二傳，負責將第二球托給攻手打"},
-  oh1:    {abbr:"OH1", zh:"大主攻", role:"大主攻；Rotation 1 由前排拉後到左邊三米線後幫手接一傳，接完再準備進攻"},
-  m1:     {abbr:"M1",  zh:"快攻一", role:"快攻手，主要在前排中間打快攻及攔網；後排時俾 L 換出，輪到開波先入返嚟"},
-  op:     {abbr:"OP",  zh:"後二",   role:"後二，主要在右邊進攻；只有喺後排時先幫手接一傳，前排時唔接一傳，直接返位準備攻擊"},
-  libero: {abbr:"L",   zh:"自由人", role:"自由人，接發球時喺後排換出快攻（R1、R2、R6 換 M2，R3、R4、R5 換 M1）；到嗰個快攻開波，L 先換出去場邊。如果 Setter 接咗第一球，第二球由 L 上前修正"},
-  oh2:    {abbr:"OH2", zh:"小主攻", role:"小主攻"}
+  m2:     {abbr:"M2",  zh:"快攻二", role:"快攻手，主要在前排中間打快攻及攔網；後排時俾 L 換出，R2 輪到佢開波先入返嚟，嗰一輪防守守後排右邊、L 喺場邊"},
+  s:      {abbr:"S",   zh:"二傳",   role:"二傳，負責將第二球托給攻手打；防守時前排喺右邊攔網，後排喺右邊防守（R5 守中間）"},
+  oh1:    {abbr:"OH1", zh:"大主攻", role:"大主攻；Rotation 1 由前排拉後到左邊三米線後幫手接一傳，接完再準備進攻；防守時前排左邊攔網、後排左邊防守"},
+  m1:     {abbr:"M1",  zh:"快攻一", role:"快攻手，主要在前排中間打快攻及攔網；後排時俾 L 換出，R5 輪到佢開波先入返嚟，嗰一輪防守守後排右邊、L 喺場邊"},
+  op:     {abbr:"OP",  zh:"後二",   role:"後二，主要在右邊進攻；只有喺後排時先幫手接一傳，前排時唔接一傳，直接返位準備攻擊；防守時前排右邊攔網、後排右邊防守（R2 守中間）"},
+  libero: {abbr:"L",   zh:"自由人", role:"自由人，接發球同防守時喺後排中間換出快攻（R1、R2、R6 換 M2，R3、R4、R5 換 M1）；R2、R5 輪到後排快攻開波，L 喺場邊，嗰一輪防守無 L，對方攞返發球權先換入。如果 Setter 接咗第一球，第二球由 L 上前修正"},
+  oh2:    {abbr:"OH2", zh:"小主攻", role:"小主攻；防守時前排左邊攔網、後排左邊防守"}
 };
 var ORDER = ["s","m2","oh1","m1","op","oh2","libero"];
 
@@ -311,27 +349,67 @@ var DIAGRAMS = [
   lines:[["oh2","libero"],["op","s"],["m1","oh1"]]},
 ];
 
+var DEFENSE = [
+ {id:"d1", rot:1, tag:"S 開波，L 守後排中間", serve:"s", serveLabel:"開波", out:"m2",
+  note:"S（二傳）喺後排右邊開波，開完波守返右邊。前排由左至右係 OH1（大主攻）、M1（快攻一）、OP（後二）攔網；後排由左至右係 OH2（小主攻）、L（自由人）、S 防守。L 換出 M2（快攻二），M2 喺場邊。",
+  front:[["oh1","OH1"],["m1","M1"],["op","OP"]],
+  back:[["oh2","OH2"],["libero","換出 M2"],["s","開波，守右邊"]],
+  pos:{oh1:[18,15],m1:[50,15],op:[82,15],oh2:[20,76],libero:[50,76],s:[80,76]}},
+ {id:"d2", rot:2, tag:"M2 開波，L 喺場邊，呢輪無 L", serve:"m2", serveLabel:"開波位", out:"libero",
+  note:"M2（快攻二）喺後排右邊開波，圖中 L（自由人）喺場邊，呢一輪防守無 L。前排由左至右係 OH1（大主攻）、M1（快攻一）、S（二傳）攔網；後排由左至右係 OH2（小主攻）、OP（後二）、M2 防守，M2 開完波守右邊。連續得分就由 M2 繼續開波、L 繼續喺場邊；對方攞返發球權，L 先換入守中間。",
+  front:[["oh1","OH1"],["m1","M1"],["s","S"]],
+  back:[["oh2","OH2"],["op","守中間"],["m2","開波，守右邊"]],
+  pos:{oh1:[18,15],m1:[50,15],s:[82,15],oh2:[20,76],op:[50,80],m2:[84,88]}},
+ {id:"d3", rot:3, tag:"OH2 開波，L 守後排中間", serve:"oh2", serveLabel:"開波後返左邊", out:"m1",
+  note:"OH2（小主攻）喺後排右邊開波，開完波返去後排左邊防守。前排由左至右係 OH1（大主攻）、M2（快攻二）、S（二傳）攔網；後排由左至右係 OH2、L（自由人）、OP（後二）防守。L 換出 M1（快攻一），M1 喺場邊。",
+  front:[["oh1","OH1"],["m2","M2"],["s","S"]],
+  back:[["oh2","開波後返左邊"],["libero","換出 M1"],["op","OP"]],
+  pos:{oh1:[18,15],m2:[50,15],s:[82,15],oh2:[20,76],libero:[50,76],op:[80,76]}},
+ {id:"d4", rot:4, tag:"OP 開波，L 守後排中間", serve:"op", serveLabel:"開波", out:"m1",
+  note:"OP（後二）喺後排右邊開波，開完波守返右邊。前排由左至右係 OH2（小主攻）、M2（快攻二）、S（二傳）攔網；後排由左至右係 OH1（大主攻）、L（自由人）、OP 防守。L 換出 M1（快攻一），M1 喺場邊。",
+  front:[["oh2","OH2"],["m2","M2"],["s","S"]],
+  back:[["oh1","OH1"],["libero","換出 M1"],["op","開波，守右邊"]],
+  pos:{oh2:[18,15],m2:[50,15],s:[82,15],oh1:[20,76],libero:[50,76],op:[80,76]}},
+ {id:"d5", rot:5, tag:"M1 開波，L 喺場邊，呢輪無 L", serve:"m1", serveLabel:"開波位", out:"libero",
+  note:"M1（快攻一）喺後排右邊開波，圖中 L（自由人）喺場邊，呢一輪防守無 L。前排由左至右係 OH2（小主攻）、M2（快攻二）、OP（後二）攔網；後排由左至右係 OH1（大主攻）、S（二傳）、M1 防守，S 守中間，M1 開完波守右邊。連續得分就由 M1 繼續開波、L 繼續喺場邊；對方攞返發球權，L 先換入守中間。",
+  front:[["oh2","OH2"],["m2","M2"],["op","OP"]],
+  back:[["oh1","OH1"],["s","守中間"],["m1","開波，守右邊"]],
+  pos:{oh2:[18,15],m2:[50,15],op:[82,15],oh1:[20,76],s:[50,80],m1:[84,88]}},
+ {id:"d6", rot:6, tag:"OH1 開波，L 守後排中間", serve:"oh1", serveLabel:"開波後返左邊", out:"m2",
+  note:"OH1（大主攻）喺後排右邊開波，開完波返去後排左邊防守。前排由左至右係 OH2（小主攻）、M1（快攻一）、OP（後二）攔網；後排由左至右係 OH1、L（自由人）、S（二傳）防守。L 換出 M2（快攻二），M2 喺場邊。",
+  front:[["oh2","OH2"],["m1","M1"],["op","OP"]],
+  back:[["oh1","開波後返左邊"],["libero","換出 M2"],["s","S"]],
+  pos:{oh2:[18,15],m1:[50,15],op:[82,15],oh1:[20,76],libero:[50,76],s:[80,76]}}
+];
+
 var state = {rot:1, player:null};
 
 function diagramFor(rot){
   return DIAGRAMS.filter(function(d){return d.rot===rot;})[0];
 }
+function defenseFor(rot){
+  return DEFENSE.filter(function(d){return d.rot===rot;})[0];
+}
 function px(x){return 18 + x*3.02;}
 function py(y){return 34 + y*3.02;}
 
-function courtSVG(d, mini){
+function courtSVG(d, mini, kind){
   var s = [];
-  s.push('<svg viewBox="0 0 386 362" role="img" aria-label="Rotation '+d.rot+' 的企位圖">');
+  s.push('<svg viewBox="0 0 386 362" role="img" aria-label="Rotation '+d.rot+' 的'+(kind==="defense"?"防守":"接一傳")+'企位圖">');
   s.push('<rect x="18" y="34" width="302" height="302" rx="4" fill="#22222a" stroke="#4a4a55" stroke-width="2"/>');
   s.push('<rect x="18" y="34" width="302" height="100" fill="rgba(255,107,74,.07)"/>');
   s.push('<rect x="8" y="24" width="322" height="7" rx="3" fill="#f4f1ec"/>');
   if(!mini) s.push('<text x="169" y="16" text-anchor="middle" fill="#a9a49b" font-size="12" letter-spacing="4">網 NET</text>');
   s.push('<line x1="18" y1="'+py(33)+'" x2="320" y2="'+py(33)+'" stroke="#6f6a62" stroke-width="1.6" stroke-dasharray="6 5"/>');
   if(!mini) s.push('<text x="314" y="'+(py(33)-7)+'" text-anchor="end" fill="#6f6a62" font-size="11">三米線</text>');
-  d.lines.forEach(function(line){
+  (d.lines||[]).forEach(function(line){
     var pts = line.map(function(k){return px(d.pos[k][0])+","+py(d.pos[k][1]);}).join(" ");
     s.push('<polyline points="'+pts+'" fill="none" stroke="#ff4a3d" stroke-width="'+(mini?4:3.4)+'" stroke-linejoin="round" stroke-linecap="round" opacity=".75"/>');
   });
+  if(kind==="defense" && !mini){
+    s.push('<text x="26" y="52" fill="#ff6b4a" font-size="12" font-weight="700" letter-spacing="2">前排攔網</text>');
+    s.push('<text x="26" y="'+(py(33)+22)+'" fill="#e8c39a" font-size="12" font-weight="700" letter-spacing="2">後排防守</text>');
+  }
   ORDER.forEach(function(k){
     if(!d.pos[k]) return;
     var p = d.pos[k], x = px(p[0]), y = py(p[1]);
@@ -343,12 +421,13 @@ function courtSVG(d, mini){
     s.push('<text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" fill="'+((isSetter||isLibero)?"#1a100c":"#f4f1ec")+'" font-size="'+(PLAYERS[k].abbr.length>2?12.5:15)+'" font-weight="900" font-family="Archivo,sans-serif">'+PLAYERS[k].abbr+'</text>');
     var label = PLAYERS[k].zh;
     s.push('<text x="'+x+'" y="'+(y+33)+'" text-anchor="middle" fill="'+(isSetter?"#ff6b4a":(isLibero?"#e8c39a":"#d8d3ca"))+'" font-size="'+(mini?14.5:13.5)+'" font-weight="700">'+label+'</text>');
+    if(d.serve===k) s.push('<text x="'+x+'" y="'+(y+50)+'" text-anchor="middle" fill="#ff6b4a" font-size="'+(mini?13:11.5)+'" font-weight="700">'+(d.serveLabel||"開波")+'</text>');
   });
-  var outKey = d.out, zx = 352, zy = py(52);
+  var outKey = d.out, zx = 352, zy = py(52), outLibero = (outKey==="libero");
   if(state.player===outKey) s.push('<circle cx="'+zx+'" cy="'+zy+'" r="25" fill="none" stroke="#e8c39a" stroke-width="3"/>');
-  s.push('<circle cx="'+zx+'" cy="'+zy+'" r="18.5" fill="none" stroke="#8a8578" stroke-width="2" stroke-dasharray="5 4"/>');
-  s.push('<text x="'+zx+'" y="'+(zy+5)+'" text-anchor="middle" fill="#a9a49b" font-size="'+(PLAYERS[outKey].abbr.length>2?12.5:15)+'" font-weight="900" font-family="Archivo,sans-serif">'+PLAYERS[outKey].abbr+'</text>');
-  s.push('<text x="'+zx+'" y="'+(zy+33)+'" text-anchor="middle" fill="#a9a49b" font-size="'+(mini?14.5:13.5)+'" font-weight="700">'+PLAYERS[outKey].zh+'</text>');
+  s.push('<circle cx="'+zx+'" cy="'+zy+'" r="18.5" fill="none" stroke="'+(outLibero?"#e8c39a":"#8a8578")+'" stroke-width="2" stroke-dasharray="5 4"/>');
+  s.push('<text x="'+zx+'" y="'+(zy+5)+'" text-anchor="middle" fill="'+(outLibero?"#e8c39a":"#a9a49b")+'" font-size="'+(PLAYERS[outKey].abbr.length>2?12.5:15)+'" font-weight="900" font-family="Archivo,sans-serif">'+PLAYERS[outKey].abbr+'</text>');
+  s.push('<text x="'+zx+'" y="'+(zy+33)+'" text-anchor="middle" fill="'+(outLibero?"#e8c39a":"#a9a49b")+'" font-size="'+(mini?14.5:13.5)+'" font-weight="700">'+PLAYERS[outKey].zh+'</text>');
   if(!mini) s.push('<text x="'+zx+'" y="'+(zy+50)+'" text-anchor="middle" fill="#6f6a62" font-size="11">場邊</text>');
   s.push('</svg>');
   return s.join("");
@@ -378,22 +457,41 @@ function zoneText(d, key){
   return depth + side + extra;
 }
 
+function defenseZoneText(d, key){
+  if(!d.pos[key]){
+    if(key==="libero") return "喺場邊，呢輪由快攻開波同守後排右邊；對方攞返發球權先換入守中間";
+    return "俾 L 換出，喺場邊等候";
+  }
+  var p = d.pos[key];
+  var side = p[0] < 34 ? "左邊" : (p[0] < 67 ? "中間" : "右邊");
+  if(p[1] < 33) return "前排"+side+"攔網";
+  var txt = "後排"+side+"防守";
+  if(key==="libero") txt += "，換出 "+PLAYERS[d.out].abbr;
+  if(d.serve===key){
+    if(d.rot===3 || d.rot===6) txt += "，喺後排右邊開波後返左邊";
+    else txt += "，呢輪由佢開波";
+  }
+  return txt;
+}
+
 function el(id){return document.getElementById(id);}
 
 function renderTabs(){
-  var rt = el("rotTabs");
-  rt.innerHTML = '<span class="ctl-label">輪轉</span>' + [1,2,3,4,5,6].map(function(r){
-    return '<button class="tab'+(state.rot===r?" on":"")+'" data-rot="'+r+'"><span class="en">R'+r+'</span></button>';
-  }).join("");
-  rt.querySelectorAll("[data-rot]").forEach(function(b){
-    b.onclick = function(){ state.rot = +b.dataset.rot; render(); };
+  ["rotTabs","defRotTabs"].forEach(function(id){
+    var rt = el(id);
+    rt.innerHTML = '<span class="ctl-label">輪轉</span>' + [1,2,3,4,5,6].map(function(r){
+      return '<button class="tab'+(state.rot===r?" on":"")+'" data-rot="'+r+'"><span class="en">R'+r+'</span></button>';
+    }).join("");
+    rt.querySelectorAll("[data-rot]").forEach(function(b){
+      b.onclick = function(){ state.rot = +b.dataset.rot; render(); };
+    });
   });
 }
 
 function rowList(items){
   return items.map(function(it){
     var p = PLAYERS[it[0]];
-    return '<li><b>'+p.abbr+' '+p.zh+'</b>'+(it[1]!==p.abbr?'<span class="role">'+(it[1].indexOf("換")===0?it[1]:"打 "+it[1])+'</span>':'')+'</li>';
+    return '<li><b>'+p.abbr+' '+p.zh+'</b>'+(it[1]!==p.abbr?'<span class="role">'+((it[1].indexOf("換")===0||it[1].indexOf("開")===0||it[1].indexOf("守")===0)?it[1]:"打 "+it[1])+'</span>':'')+'</li>';
   }).join("");
 }
 
@@ -406,6 +504,13 @@ function render(){
   el("infoNote").textContent = d.note;
   el("frontRow").innerHTML = rowList(ROWS[d.rot].front);
   el("backRow").innerHTML = rowList(ROWS[d.rot].back);
+  var dd = defenseFor(state.rot);
+  el("defCourt").innerHTML = courtSVG(dd, false, "defense");
+  el("defInfoTag").textContent = dd.tag;
+  el("defInfoTitle").innerHTML = '<span class="en">Rotation '+dd.rot+'</span> 防守';
+  el("defInfoNote").textContent = dd.note;
+  el("defFrontRow").innerHTML = rowList(dd.front);
+  el("defBackRow").innerHTML = rowList(dd.back);
   renderFind();
   renderMinis();
 }
@@ -425,14 +530,15 @@ function renderFind(){
   var key = state.player || "s";
   el("findBody").innerHTML = [1,2,3,4,5,6].map(function(r){
     var txt = zoneText(diagramFor(r),key);
-    return '<tr><td class="rot">R'+r+'</td><td><b>'+PLAYERS[key].abbr+'</b>：'+txt+'</td></tr>';
+    var dtxt = defenseZoneText(defenseFor(r),key);
+    return '<tr><td class="rot">R'+r+'</td><td><b>'+PLAYERS[key].abbr+'</b>：'+txt+'</td><td>'+dtxt+'</td></tr>';
   }).join("");
 }
 
 function renderMinis(){
   el("miniGrid").innerHTML = DIAGRAMS.map(function(d){
     return '<button class="mini" data-id="'+d.id+'">'+courtSVG(d,true)+
-      '<div class="t"><span class="en">R'+d.rot+'</span> · '+d.tag+'</div></button>';
+      '<div class="t">接一傳 <span class="en">R'+d.rot+'</span> · '+d.tag+'</div></button>';
   }).join("");
   el("miniGrid").querySelectorAll("[data-id]").forEach(function(b){
     b.onclick = function(){
@@ -440,6 +546,18 @@ function renderMinis(){
       state.rot = d.rot;
       render();
       el("viewer").scrollIntoView({behavior:"smooth"});
+    };
+  });
+  el("defMiniGrid").innerHTML = DEFENSE.map(function(d){
+    return '<button class="mini" data-id="'+d.id+'">'+courtSVG(d,true,"defense")+
+      '<div class="t">防守 <span class="en">R'+d.rot+'</span> · '+d.tag+'</div></button>';
+  }).join("");
+  el("defMiniGrid").querySelectorAll("[data-id]").forEach(function(b){
+    b.onclick = function(){
+      var d = DEFENSE.filter(function(x){return x.id===b.dataset.id;})[0];
+      state.rot = d.rot;
+      render();
+      el("defense").scrollIntoView({behavior:"smooth"});
     };
   });
 }
