@@ -157,7 +157,7 @@
     <div>
     <p class="kicker">Spikle · Rotation</p>
     <h1><span class="en">Spikle</span> 輪轉企位</h1>
-    <p class="lead">本頁整理 Spikle 在對方發球前的企位。Rotation 1–6 是六個輪轉位置，全部由 S（二傳）負責二傳，OH1 全部唔 stay，只有一套企位。接發球時 L（自由人）喺場內後排，換出後排快攻；到嗰個快攻輪到開波，L 先換出去場邊。位置用香港叫法：二傳、大主攻、小主攻、快攻、後二、自由人，不用球員姓名。</p>
+    <p class="lead">本頁整理 Spikle 在對方發球前的企位。Rotation 1–6 是六個輪轉位置，全部由 S（二傳）負責二傳，OH1 唔 stay。接發球時 L（自由人）喺場內後排，換出後排快攻；到嗰個快攻輪到開波，L 先換出去場邊。位置用香港叫法：二傳、大主攻、小主攻、快攻、後二、自由人，不用球員姓名。</p>
     <div class="legend">
       <span><i class="dot setter"></i>橙色圓圈 = 二傳 S</span>
       <span><i class="dot player"></i>灰色圓圈 = 其他位置</span>
@@ -174,7 +174,7 @@
 <section id="viewer">
   <div class="wrap">
     <h2><span class="num">01</span>企位圖</h2>
-    <p class="sub">選輪轉就睇到企位，全部由 S 二傳，OH1 唔 stay，唔再分 stay／唔 stay 兩種打法。</p>
+    <p class="sub">選輪轉就睇到企位，全部由 S 二傳，OH1 唔 stay。</p>
     <div class="controls">
       <div class="ctl-row" id="rotTabs"><span class="ctl-label">輪轉</span></div>
     </div>
@@ -299,8 +299,8 @@ var DIAGRAMS = [
   note:"S 在前排左邊負責二傳，M2 站在左邊三米線附近。OH2 在後排左邊，L 換出 M1 守後排中間，OP 守右邊；M1 喺場邊。",
   pos:{s:[14,14],m2:[20,33],oh2:[26,72],oh1:[46,80],libero:[58,94],op:[78,72]},
   lines:[["m2","oh2"],["oh1","libero","op"]]},
- {id:"r5-s", rot:5, setter:"s", tag:"教練確認 · L 換 M1", out:"m1",
-  note:"照教練 R5 圖：M2 在前排左邊，Setter 上前到前排中間負責二傳，OP 企三米線右邊；後排由左至右是 OH2、OH1、L，負責接發球。L 換出 M1，M1 喺場邊，到 M1 開波 L 先換出去。",
+ {id:"r5-s", rot:5, setter:"s", tag:"L 換 M1", out:"m1",
+  note:"M2 在前排左邊，Setter 上前到前排中間負責二傳，OP 企三米線右邊；後排由左至右是 OH2、OH1、L，負責接發球。L 換出 M1，M1 喺場邊，到 M1 開波 L 先換出去。",
   pos:{m2:[22,20],s:[42,27],op:[80,38],oh2:[24,72],oh1:[52,78],libero:[74,70]},
   lines:[["m2","oh2","op"],["s","oh1","libero"]]},
  {id:"r6-s", rot:6, setter:"s", tag:"S 二傳", out:"m2",
